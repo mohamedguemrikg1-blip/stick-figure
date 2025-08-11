@@ -9,5 +9,6 @@ basic.showLeds(`
     . # . # .
     . # . # .
     `)
+basic.pause(1000)
 basic.showArrow(ArrowNames.SouthEast)
 record.playAudio(record.BlockingState.Blocking)
